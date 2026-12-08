@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+.git/
+.claude/
+.run/
+logs/
+data/*.db
+data/*.db-*
+**/__pycache__/
+.pytest_cache/
+*.md
+!README.md
+docs/live_run*
+docs/test_output.txt
